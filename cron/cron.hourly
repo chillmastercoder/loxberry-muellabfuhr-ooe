@@ -1,0 +1,9 @@
+#!/bin/bash
+# Stündlicher Cronjob: aktualisiert die Abfuhrtermine und die statische HTML,
+# wenn der letzte Versuch mindestens 6 Stunden zurückliegt.
+# REPLACELBPBINDIR wird bei der Installation durch das tatsächliche
+# Plugin-Bin-Verzeichnis ersetzt.
+PYTHON=/usr/bin/python3
+[ -x "$PYTHON" ] || PYTHON=python3
+"$PYTHON" "REPLACELBPBINDIR/update.py" --if-stale-hours 6 --quiet >/dev/null 2>&1
+exit 0

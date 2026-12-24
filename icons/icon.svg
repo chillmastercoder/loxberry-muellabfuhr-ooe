@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Müllabfuhr Oberösterreich">
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="#277e41"/>
+  <rect x="220" y="106" width="72" height="59" rx="16" fill="#ffffff"/>
+  <rect x="146" y="154" width="220" height="49" rx="17" fill="#ffffff"/>
+  <path d="M178 226h156l-12 162c0 24.3-17.6 44-40 44h-52c-22.4 0-40-19.7-40-44z" fill="#ffffff"/>
+  <rect x="222" y="278" width="20" height="108" rx="9" fill="#277e41"/>
+  <rect x="270" y="278" width="20" height="108" rx="9" fill="#277e41"/>
+</svg>
